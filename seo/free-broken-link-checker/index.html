@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Broken Link Checker - Calcotia</title>
+<meta name="description" content="Free broken link checker from Calcotia. Scan up to 50 pages for broken links, missing images and redirects. No signup, no credit card.">
+<link rel="canonical" href="https://calcotia.online/seo/free-broken-link-checker/">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="icon" href="/favicon.ico">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/"><span class="brand-icon">&#128279;</span> Calcotia</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/#tools">Tools</a>
+      <a href="/seo/free-broken-link-checker/">Broken Link Checker</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <a class="btn btn-small header-cta" href="/seo/free-broken-link-checker/">Free Scan</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <span class="pill">Free tool - no signup</span>
+    <h1>Free Broken Link Checker</h1>
+    <p class="lead">Crawl your whole site, not just one page. Find broken links, missing images and redirect loops that hurt your SEO.</p>
+    <ul class="trust">
+      <li>No signup</li>
+      <li>No credit card</li>
+      <li>Up to 50 pages free</li>
+    </ul>
+  </section>
+
+  <section class="section" style="padding-top: 48px;">
+    <div class="wrap">
+      <div class="tool-box">
+        <form id="scan-form" class="tool-form">
+          <input type="url" id="scan-url" name="url" placeholder="https://example.com" required inputmode="url" autocomplete="off">
+          <button type="submit" class="btn" id="scan-btn">Scan now</button>
+        </form>
+        <p class="progress" id="progress" aria-live="polite">Enter a website URL above to start a free scan. We scan up to 50 pages.</p>
+        <div class="error-box" id="error-box" role="alert"></div>
+        <div class="summary" id="summary">
+          <div class="stat"><strong id="stat-pages">0</strong><span>Pages scanned</span></div>
+          <div class="stat"><strong id="stat-links">0</strong><span>Links checked</span></div>
+          <div class="stat"><strong id="stat-broken">0</strong><span>Broken links</span></div>
+        </div>
+        <div class="results-wrap" id="results-wrap">
+          <table class="results">
+            <thead>
+              <tr><th>URL</th><th>Status</th><th>Type</th><th>Found on</th></tr>
+            </thead>
+            <tbody id="results-body"></tbody>
+          </table>
+        </div>
+        <div class="export-row" id="export-row">
+          <button type="button" class="btn btn-ghost" id="export-btn">Download CSV</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-light">
+    <div class="narrow seo-text">
+      <h2>What is a Broken Link Checker?</h2>
+      <p>A broken link checker scans your website to find links that no longer work. These are also called dead links or 404 errors. This tool crawls your website, visits up to 50 pages on the free plan, and checks every link and image with a real request.</p>
+      <h2>What does this tool check?</h2>
+      <p>This tool reports 404 errors and other client errors, server errors, redirect loops, broken images, and links to domains that no longer exist. Links that time out are listed as errors, not counted as working links.</p>
+      <h2>Free limit: 50 pages</h2>
+      <p>The free scan covers up to 50 pages of one website, with no signup and no credit card. The scan checks links one at a time to keep the load low on your site. If your site has more than 50 pages, the scan stops at 50 and shows the results found so far.</p>
+      <h2>How to fix broken links</h2>
+      <p>Set up a 301 redirect if the content moved, update the link to the correct page, or remove the link if no good replacement exists. Run a scan at least once a month, or weekly if you update your site often.</p>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <h2>Find broken links on your website</h2>
+    <p>Run a free scan now. No signup, no credit card.</p>
+    <a class="btn" href="#scan-form">Start free scan</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Calcotia</div>
+      <p>Free SEO tools for small sites and growing businesses.</p>
+    </div>
+    <div>
+      <h4>Tools</h4>
+      <a href="/seo/free-broken-link-checker/">Broken Link Checker</a>
+      <a href="/#tools">All tools</a>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <a href="/seo/free-broken-link-checker/">How it works</a>
+      <a href="/#tools">SEO tools</a>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+      <a href="/privacy.html">Privacy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    (c) 2026 Calcotia. <a href="/privacy.html">Privacy</a> <a href="/about.html">Terms</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var form = document.getElementById('scan-form');
+  var urlInput = document.getElementById('scan-url');
+  var btn = document.getElementById('scan-btn');
+  var progress = document.getElementById('progress');
+  var errorBox = document.getElementById('error-box');
+  var summary = document.getElementById('summary');
+  var resultsWrap = document.getElementById('results-wrap');
+  var resultsBody = document.getElementById('results-body');
+  var exportRow = document.getElementById('export-row');
+  var exportBtn = document.getElementById('export-btn');
+  var lastRows = [];
+
+  function badge(status) {
+    var n = Number(status);
+    if (n === 0) return '<span class="badge badge-grey">Error</span>';
+    if (n >= 200 && n < 300) return '<span class="badge badge-green">' + n + '</span>';
+    if (n >= 300 && n < 400) return '<span class="badge badge-amber">' + n + '</span>';
+    return '<span class="badge badge-red">' + n + '</span>';
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function showError(msg) {
+    errorBox.textContent = msg;
+    errorBox.style.display = 'block';
+  }
+  function clearError() {
+    errorBox.textContent = '';
+    errorBox.style.display = 'none';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    clearError();
+    var url = urlInput.value.trim();
+    if (!url) { showError('Please enter a website URL.'); return; }
+    if (!/^https?:\/\//i.test(url)) { url = 'https://' + url; }
+    btn.disabled = true;
+    btn.textContent = 'Scanning...';
+    progress.textContent = 'Scanning ' + url + '. This can take up to a minute for 50 pages. Please wait.';
+    summary.style.display = 'none';
+    resultsWrap.style.display = 'none';
+    exportRow.style.display = 'none';
+    resultsBody.innerHTML = '';
+    lastRows = [];
+
+    fetch('/api/scan', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ url: url, maxPages: 50 })
+    }).then(function (res) {
+      return res.json().then(function (data) {
+        return { ok: res.ok, status: res.status, data: data };
+      });
+    }).then(function (r) {
+      btn.disabled = false;
+      btn.textContent = 'Scan now';
+      if (!r.ok || r.data.error) {
+        progress.textContent = 'Scan did not finish.';
+        showError(r.data.error || ('Scan failed with status ' + r.status + '. Please try again.'));
+        return;
+      }
+      var d = r.data;
+      document.getElementById('stat-pages').textContent = d.scanned || 0;
+      document.getElementById('stat-links').textContent = d.totalLinks || 0;
+      document.getElementById('stat-broken').textContent = (d.broken || []).length;
+      summary.style.display = 'flex';
+      lastRows = d.broken || [];
+      if (lastRows.length === 0) {
+        progress.textContent = 'No broken links found in ' + (d.scanned || 0) + ' pages. ' + (d.totalLinks || 0) + ' links checked.';
+      } else {
+        progress.textContent = 'Found ' + lastRows.length + ' broken link(s) in ' + (d.scanned || 0) + ' pages.';
+        resultsBody.innerHTML = lastRows.map(function (row) {
+          return '<tr><td>' + esc(row.url) + '</td><td>' + badge(row.status) + '</td><td>' + esc(row.type || 'link') + '</td><td>' + esc(row.foundOn || '') + '</td></tr>';
+        }).join('');
+        resultsWrap.style.display = 'block';
+        exportRow.style.display = 'block';
+      }
+    }).catch(function () {
+      btn.disabled = false;
+      btn.textContent = 'Scan now';
+      progress.textContent = 'Scan did not finish.';
+      showError('Could not reach the scan service. Please check your connection and try again.');
+    });
+  });
+
+  exportBtn.addEventListener('click', function () {
+    if (!lastRows.length) return;
+    var csv = 'URL,Status,Type,Found on\n' + lastRows.map(function (r) {
+      function q(v) { return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"'; }
+      return [q(r.url), q(r.status), q(r.type || 'link'), q(r.foundOn || '')].join(',');
+    }).join('\n');
+    var blob = new Blob([csv], { type: 'text/csv' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'broken-links.csv';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  });
+})();
+</script>
+</body>
+</html>
