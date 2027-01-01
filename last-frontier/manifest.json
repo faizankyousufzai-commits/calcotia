@@ -1,13 +1,1 @@
-{
-  "apk_changelog": "Last Frontier v1.0.0 - first release. No forced update.",
-  "apk_sha256": "7148e4c1e64cf94865dd2b657c5c765831a08c02420199f728dedd266238587d",
-  "apk_size": 71900373,
-  "apk_url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/last-frontier-v1.0.0/Last-Frontier-v1.0.0.apk",
-  "apk_version_code": 1,
-  "apk_version_name": "1.0.0",
-  "data_changelog": "Bundled game data v1. No separate data update yet.",
-  "data_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "data_size": 0,
-  "data_url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/last-frontier-v1.0.0/data_v1.pck",
-  "data_version": 1
-}
+{"apk_changelog":"Last Frontier v1.0.1 - map realism pass, gun animations, mission bug fix, rider seated holding reins, online updates from Calcotia repo.","apk_sha256":"6ac7a630389280625bb12c388c124c25d5d11799d23c1cd4207e8a1c1ec5cf19","apk_size":79822902,"apk_url":"https://github.com/faizankyousufzai-commits/calcotia/releases/download/last-frontier-v1.0.1/Last-Frontier-v1.0.1.apk","apk_version_code":2,"apk_version_name":"1.0.1","data_changelog":"Game data v2 - realism map, gun animation, mission fix, seated rider with reins.","data_sha256":"3af1d70b5e8d8ed57df47d4dbb592d5d4a7f7ab42125ef5662f9c0aa0d6aa063","data_size":50553696,"data_url":"https://github.com/faizankyousufzai-commits/calcotia/releases/download/last-frontier-v1.0.1/last-frontier-data-v2.pck","data_version":2}
