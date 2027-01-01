@@ -1,0 +1,13 @@
+{
+  "apk_changelog": "Last Frontier v1.0.0 - first release. No forced update.",
+  "apk_sha256": "7148e4c1e64cf94865dd2b657c5c765831a08c02420199f728dedd266238587d",
+  "apk_size": 71900373,
+  "apk_url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/last-frontier-v1.0.0/Last-Frontier-v1.0.0.apk",
+  "apk_version_code": 1,
+  "apk_version_name": "1.0.0",
+  "data_changelog": "Bundled game data v1. No separate data update yet.",
+  "data_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "data_size": 0,
+  "data_url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/last-frontier-v1.0.0/data_v1.pck",
+  "data_version": 1
+}
