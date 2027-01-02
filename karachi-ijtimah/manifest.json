@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "apk_version_code": 2,
-  "apk_version_name": "1.0.1",
-  "apk_url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-v1.0.1/OUTLAW-v1.0.1.apk",
-  "apk_size": 94284832,
-  "apk_sha256": "dfe53543bc9f2a771d634c373276c4e862b5e05ab236e9287359d6396737c94e",
-  "apk_changelog": "OUTLAW v1.0.1: start menu, pause menu, settings, no Unity splash, rickshaw driving, player animation.",
-  "min_apk_version_code": 2,
-  "data_changelog": "OUTLAW data v3: player visible, rocky ground, real house/road/hill textures, driveable rickshaw, proper animation.",
+  "apk_version_code": 3,
+  "apk_version_name": "1.0.2",
+  "apk_url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-v1.0.2/OUTLAW-v1.0.2.apk",
+  "apk_size": 94333739,
+  "apk_sha256": "150d9987e154cb81b8a760268f3843e7b39a93ceb9a05dec49c63a4c28ac656a",
+  "apk_changelog": "OUTLAW v1.0.2: pickup driving, 120 FPS settings (Medium default), pack versions in menu.",
+  "min_apk_version_code": 3,
+  "data_changelog": "OUTLAW data v4: real buildings, trees, 3D ground, Vigo-style pickup, player visible fix.",
   "packs": [
     {
       "id": "map-ijtimah",
-      "version": 3,
-      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v3/map-ijtimah-v3.zip",
-      "size": 17453067,
-      "sha256": "da4b8ecf97eb0bd06d3ff93641eed7a370c9ee9da581c8b256bb62e887cec09b",
+      "version": 4,
+      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v4/map-ijtimah-v4.zip",
+      "size": 29048669,
+      "sha256": "efdd476c5c1122227a2a1be858c3c5ab8296248acdef1ff6db44ebead5eb8e48",
       "required": true,
-      "changelog": "OUTLAW map v3: player/camera/ground fixes, rocky ground, real textures, Karachi roads, rickshaw."
+      "changelog": "OUTLAW map v4: real Mint Pakistani buildings on real footprints (near LOD), MegaKit trees, 3D rocky ground with scatter, white Vigo-style pickup, ACES/bloom on HD."
     },
     {
       "id": "player",
-      "version": 2,
-      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v3/player-v2.zip",
-      "size": 4301595,
-      "sha256": "ddfe4f7e4c51b6003dec70298d346e58283ad7366585949627d9563f355a85f2",
+      "version": 3,
+      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v4/player-v3.zip",
+      "size": 4287276,
+      "sha256": "d055102efb2125b798534221107131405cd65faf98c14be39b9184e92b9601ac",
       "required": true,
-      "changelog": "Player v2: model with idle/walk/run/jump/driving animation."
+      "changelog": "Player v3: visible-player fix (occlusion variant removed, culling safeguards), idle/walk/run/jump/driving animation."
     }
   ]
 }
