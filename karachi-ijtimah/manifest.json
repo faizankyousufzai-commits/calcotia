@@ -5,18 +5,18 @@
   "apk_url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-v1.0.0/OUTLAW-v1.0.0.apk",
   "apk_size": 92690837,
   "apk_sha256": "d4cec8e0a83cad8b5954bd7c5aafe9764e221283fe81570f4ec98157cf3f39af",
-  "apk_changelog": "OUTLAW first release: launcher. Game data downloads on first launch.",
+  "apk_changelog": "OUTLAW launcher. Game data downloads on first launch.",
   "min_apk_version_code": 1,
-  "data_changelog": "Karachi Ijtimah map and player data.",
+  "data_changelog": "OUTLAW map data v2: ground collision fix.",
   "packs": [
     {
       "id": "map-ijtimah",
-      "version": 1,
-      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v1/map-ijtimah-v1.zip",
-      "size": 10216984,
-      "sha256": "063b5b57103a3db40344f836f11dcad07d0f9ad6b48cd5d426c13907614533ea",
+      "version": 2,
+      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v2/map-ijtimah-v2.zip",
+      "size": 10054035,
+      "sha256": "bb1d7d074ce8dc832d83f0fbd037d88fa432442eef47e58dc9ce195400cd7070",
       "required": true,
-      "changelog": "OUTLAW Karachi Ijtimah map, real building footprints, houses and terrain."
+      "changelog": "OUTLAW map v2: ground collision fix, real building footprints, houses and terrain."
     },
     {
       "id": "player",
