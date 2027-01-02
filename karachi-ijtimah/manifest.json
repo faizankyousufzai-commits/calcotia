@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "apk_version_code": 1,
-  "apk_version_name": "1.0.0",
-  "apk_url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-v1.0.0/OUTLAW-v1.0.0.apk",
-  "apk_size": 92690837,
-  "apk_sha256": "d4cec8e0a83cad8b5954bd7c5aafe9764e221283fe81570f4ec98157cf3f39af",
-  "apk_changelog": "OUTLAW launcher. Game data downloads on first launch.",
-  "min_apk_version_code": 1,
-  "data_changelog": "OUTLAW map data v2: ground collision fix.",
+  "apk_version_code": 2,
+  "apk_version_name": "1.0.1",
+  "apk_url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-v1.0.1/OUTLAW-v1.0.1.apk",
+  "apk_size": 94284832,
+  "apk_sha256": "dfe53543bc9f2a771d634c373276c4e862b5e05ab236e9287359d6396737c94e",
+  "apk_changelog": "OUTLAW v1.0.1: start menu, pause menu, settings, no Unity splash, rickshaw driving, player animation.",
+  "min_apk_version_code": 2,
+  "data_changelog": "OUTLAW data v3: player visible, rocky ground, real house/road/hill textures, driveable rickshaw, proper animation.",
   "packs": [
     {
       "id": "map-ijtimah",
-      "version": 2,
-      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v2/map-ijtimah-v2.zip",
-      "size": 10054035,
-      "sha256": "bb1d7d074ce8dc832d83f0fbd037d88fa432442eef47e58dc9ce195400cd7070",
+      "version": 3,
+      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v3/map-ijtimah-v3.zip",
+      "size": 17453067,
+      "sha256": "da4b8ecf97eb0bd06d3ff93641eed7a370c9ee9da581c8b256bb62e887cec09b",
       "required": true,
-      "changelog": "OUTLAW map v2: ground collision fix, real building footprints, houses and terrain."
+      "changelog": "OUTLAW map v3: player/camera/ground fixes, rocky ground, real textures, Karachi roads, rickshaw."
     },
     {
       "id": "player",
-      "version": 1,
-      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v1/player-v1.zip",
-      "size": 4180564,
-      "sha256": "c90a75d05b43d600bc713c83c922757d2f29a1bbc4dd11523981d704c879e255",
+      "version": 2,
+      "url": "https://github.com/faizankyousufzai-commits/calcotia/releases/download/karachi-ijtimah-data-v3/player-v2.zip",
+      "size": 4301595,
+      "sha256": "ddfe4f7e4c51b6003dec70298d346e58283ad7366585949627d9563f355a85f2",
       "required": true,
-      "changelog": "Player model and textures."
+      "changelog": "Player v2: model with idle/walk/run/jump/driving animation."
     }
   ]
 }
